@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family:
+    "SUIT Variable",
+    "Pretendard Variable",
+    "Noto Sans KR",
+    sans-serif;
+  color: #f5f5f4;
+  background: #0c0a09;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top, rgba(8, 145, 178, 0.18), transparent 25%),
+    linear-gradient(180deg, #0c0a09 0%, #111827 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+input {
+  font: inherit;
+}
